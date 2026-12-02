@@ -1,0 +1,14 @@
+{
+  "name": "day-1",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check",
+    "dev": "bun run --hot ./src/main.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
